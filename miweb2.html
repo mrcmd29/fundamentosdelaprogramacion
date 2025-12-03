@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arriendo</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #9feb7e;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .XD, .XD2, .XD3, .XD4 {
+            background-color: #f0f0f0;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            margin: 20px auto;
+            max-width: 600px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            margin: 10px 0;
+        }
+
+        img {
+            margin: 10px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        form label {
+            margin-top: 10px;
+        }
+
+        form input, form textarea {
+            width: 90%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        form button {
+            margin-top: 15px;
+            padding: 10px 20px;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        #btnSubir {
+            display: none; 
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 999;
+            font-size: 18px;
+            border: none;
+            outline: none;
+            background-color: #333;
+            color: white;
+            cursor: pointer;
+            padding: 12px 16px;
+            border-radius: 50%;
+            transition: background-color 0.3s;
+        }
+
+        #btnSubir:hover {
+            background-color: #555;
+        }
+
+        /* GIF que baja con scroll */
+        #gifScroll {
+            position: fixed;
+            top: 0;
+            left: 10px;
+            width: 100px;
+            z-index: 999;
+            transition: top 0.1s linear;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- GIF que baja con scroll -->
+    <img id="gifScroll" src="https://media.giphy.com/media/XreQmk7ETCak0/giphy.gif" alt="gif animado">
+
+    <div class="container">
+        <div class="navbar">
+            <b><a href="">HOME</a></b>
+        </div>
+
+        <h1>Cabañas Juanito</h1>
+        <h2>Bienvenido a Cabañas Juanito</h2>
+        <p>Disfruta de la naturaleza y la tranquilidad en nuestras cabañas.</p>
+        <p>Para más información, contáctanos al correo: juanito@gmail.com</p>
+
+        <div class="XD4">
+            <h1>Servicios</h1>
+            <ul>
+                <li><img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Sign-check-icon.png" alt="✔" width="20" style="vertical-align: middle; margin-right: 8px;"><h2 style="display: inline;">Wi-Fi gratuito</h2></li>
+                <li><img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Sign-check-icon.png" alt="✔" width="20" style="vertical-align: middle; margin-right: 8px;"><h2 style="display: inline;">Estacionamiento privado</h2></li>
+                <li><img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Sign-check-icon.png" alt="✔" width="20" style="vertical-align: middle; margin-right: 8px;"><h2 style="display: inline;">Servicio de limpieza diario</h2></li>
+                <li><img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Sign-check-icon.png" alt="✔" width="20" style="vertical-align: middle; margin-right: 8px;"><h2 style="display: inline;">Desayuno incluido</h2></li>
+            </ul>
+        </div>
+
+        <div class="XD3">
+            <h3>Galería</h3>
+            <img src="https://images.homify.com/v1458742164/p/photo/image/1418653/biedronka_r01.jpg" alt="Cabañas Juanito" style="width:300px;height:200px;">
+            <img src="https://a0.muscache.com/im/pictures/miso/Hosting-1282666538205967672/original/c13caa2d-400c-44ce-9ada-533ec734d7d0.jpeg?im_w=720" alt="Cabañas Juanito" style="width:300px;height:200px;">
+        </div>
+
+        <div class="XD2">
+            <h3>Ubicación</h3>
+            <p>Nuestras cabañas están ubicadas en el corazón de la naturaleza, rodeadas de montañas y ríos.</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.123456789012!2d-122.419415484681!3d37.774929279759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c8b8b8b8b%3A0x8b8b8b8b8b8b8b8b!2sCabañas%20Juanito!5e0!3m2!1sen!2sus!4v1616161616161" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+
+        <div>
+            <h1>Ideal para toda la familia</h1>
+            <b><p>Si estás interesado deja tu información abajo!</p></b>
+            <img src="https://media.istockphoto.com/id/1447123729/es/foto/familia-madre-y-padre-con-hijo-para-vacaciones-vacaciones-y-ser-felices-juntos-al-aire-libre.jpg?s=612x612&w=0&k=20&c=74gVFrQett_52_qiEo-oE7cxj1dJY6L7SzId1kIKke8=" alt="Cabañas Juanito" style="width:600px;height:400px;">
+        </div>
+
+        <div class="XD">
+            <h3>Contacto</h3>
+            <form action="https://example.com/contact" method="post">
+                <label for="name">Nombre:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Mensaje:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Jorge Mendoza. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <button onclick="scrollToTop()" id="btnSubir" title="Volver arriba">↑</button>
+
+    <script>
+        window.onscroll = function () {
+            const btn = document.getElementById("btnSubir");
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                btn.style.display = "block";
+            } else {
+                btn.style.display = "none";
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Script para que el GIF se mueva con el scroll
+        window.addEventListener('scroll', () => {
+            const gif = document.getElementById('gifScroll');
+            gif.style.top = window.scrollY + 'px';
+        });
+    </script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+
+</html>

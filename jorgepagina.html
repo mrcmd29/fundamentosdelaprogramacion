@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página Jorge</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .container {
+      background-color: white;
+      padding: 30px;
+      max-width: 500px;
+      width: 90%;
+      margin: 20px auto;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1, h2 {
+      color: #4caf50;
+      text-align: center;
+    }
+
+    p {
+      text-align: center;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      background-color: #e7f3fe;
+      margin: 5px 0;
+      padding: 10px;
+      border-radius: 5px;
+    }
+
+    form {
+      margin-top: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+
+    input[type="submit"] {
+      background-color: #4caf50;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 4px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    footer {
+      background-color: #ddd;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: auto;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Jorge Mendoza</h1>
+    <p>En esta página encontrarás información sobre mí y mis proyectos.</p>
+
+    <ul>
+      <li>Programación</li>
+      <li>Desarrollo web</li>
+      <li>Inteligencia artificial</li>
+    </ul>
+  </div>
+
+  <div class="container">
+    <h2>Si necesitas algun servicio puedes dejar tus datos aquí</h2>
+    <form action="https://example.com/submit" method="post">
+      <label for="name">Nombre:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required />
+
+      <input type="submit" value="Enviar" />
+    </form>
+  </div>
+
+  <div class="container">
+    <h2>Proyectos Recientes</h2>
+    <ul>
+      <li>Desarrollo de una aplicación móvil</li>
+      <li>Creación de un sitio web interactivo</li>
+      <li>Implementación de un sistema de IA</li>
+    </ul>
+  </div>
+
+  <footer>
+    &copy; 2025 Jorge Mendoza
+  </footer>
+
+</body>
+</html>
